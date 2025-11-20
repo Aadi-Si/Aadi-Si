@@ -1,16 +1,50 @@
-## Hi there 👋
+👋 Hi, I’m Aditya Singh
+🚀 Full-Stack Developer | MERN | React Specialist | Problem Solver
 
-<!--
-**Aadi-Si/Aadi-Si** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Passionate about building scalable web apps, clean UI, and meaningful digital experiences.
 
-Here are some ideas to get you started:
+🔥 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Full-Stack Developer focused on MERN stack
+
+🎨 Strong interest in UI/UX, animations, and modern front-end tools
+
+🤖 Exploring AI integrations, LLMs, and automation
+
+📚 Constantly learning & building real-world projects
+
+🎯 Goal: Become a highly skilled Software Developer who builds impactful products
+
+🛠️ Tech Stack & Skills
+Frontend
+
+React.js, Next.js
+
+JavaScript (ES6+), TypeScript
+
+Tailwind CSS, GSAP, Redux Toolkit
+
+HTML5, CSS3, Responsive Design
+
+Backend
+
+Node.js, Express.js
+
+REST APIs, Authentication, JWT
+
+Python (basic)
+
+Database & Cloud
+
+MongoDB, Mongoose
+
+Firebase, Render, Vercel
+
+Tools & Others
+
+Git, GitHub
+
+Postman
+
+Docker (basic)
+
